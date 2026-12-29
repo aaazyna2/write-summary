@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+dist/
+
+# 试用时产生的材料和成品，可能含个人信息
+/demo/
+写总结_输出/
