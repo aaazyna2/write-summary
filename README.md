@@ -3,7 +3,7 @@
 [![CI](../../actions/workflows/ci.yml/badge.svg)](../../actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-给 AI 助手用的 [Agent Skill](https://agentskills.io)。指给它一个装材料的文件夹，它写出年终总结、述职报告、项目复盘，或者按原格式填好 Word、Excel 考核表。每个数字都能指回某份文件的某一处。
+给 AI 助手用的 [Agent Skill](https://agentskills.io)。指给它一个装材料的文件夹，它写出年终总结、述职报告、项目复盘，或者按原格式填好 Word、Excel 考核表。每个数字都能指回某份文件的某一处。如果懒得整理，也可将大部分材料所在的总文件夹给它。
 
 | 空白模板 | 填好的成品 |
 |:-:|:-:|
