@@ -1,0 +1,35 @@
+name: 问题反馈
+description: 读取出错、字段没认对、版式变了、核对误报或漏报
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **请勿上传真实材料。** 考核表和总结里常有身份证号、手机号和同事姓名。请用虚构内容重做一份最小的文件来复现。
+  - type: textarea
+    id: what
+    attributes:
+      label: 发生了什么
+      description: 你要它做什么，结果怎样，本来应该怎样。
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: 脚本输出
+      description: 有报错或核对结果就贴上来，先删掉个人信息。
+      render: text
+  - type: input
+    id: env
+    attributes:
+      label: 环境
+      placeholder: 例：Windows 11，Python 3.12，Office 2021，Claude Code，write-summary 1.0.0
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 确认
+      options:
+        - label: 内容和附件里没有真实的个人或单位信息
+          required: true

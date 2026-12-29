@@ -1,0 +1,15 @@
+{
+  "name": "write-summary",
+  "description": "「写总结」技能：写总结、填考核表",
+  "owner": {
+    "name": "write-summary contributors"
+  },
+  "plugins": [
+    {
+      "name": "write-summary",
+      "source": "./",
+      "description": "根据本地文件夹里的材料撰写年终总结、述职报告，或按原格式填写 Word/Excel 考核表，每个数字都有出处。",
+      "category": "productivity"
+    }
+  ]
+}

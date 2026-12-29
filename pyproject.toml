@@ -1,0 +1,36 @@
+# 只供开发使用：测试和代码检查。技能本身不需要安装，脚本依赖写在各自文件头部。
+[project]
+name = "write-summary"
+version = "1.0.0"
+description = "「写总结」技能的开发环境"
+requires-python = ">=3.10"
+dependencies = [
+    "python-docx",
+    "openpyxl",
+    "python-pptx",
+    "pypdfium2",
+    "pillow",
+    "lxml",
+    "pywin32; sys_platform == 'win32'",
+]
+
+[dependency-groups]
+dev = ["pytest", "pyyaml", "ruff"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 140
+target-version = "py310"
+src = ["skills/write-summary/scripts", "tests", "evals", "tools"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "I"]
+# E402：脚本先关掉字节码缓存再导入，免得在技能目录里留下 __pycache__
+# B905、E731：表格行列本就可能不等长；短小的取值函数用 lambda 更清楚
+ignore = ["E402", "E731", "B905"]

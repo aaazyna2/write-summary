@@ -1,0 +1,15 @@
+name: 功能建议
+description: 新的文体、表格样式或文件格式
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: 你在做什么事，现在卡在哪里
+      description: 说说实际场景。涉及表格时，描述结构或附上空表，不要附填好的真实表格。
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: 希望它怎么做
